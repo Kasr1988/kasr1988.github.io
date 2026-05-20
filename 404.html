@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>404 — Page Not Found | Abdullah Ahmed Ashan</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D1F3C'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='32' font-weight='800' fill='%2300C9A7' text-anchor='middle'%3EAA%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<style>
+  .page-404{
+    min-height:100vh;
+    display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);
+    text-align:center;padding:2rem;position:relative;overflow:hidden;
+  }
+  .page-404 .hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.03) 1px,transparent 1px);background-size:60px 60px}
+  .err-inner{position:relative;z-index:2;max-width:560px}
+  .err-code{
+    font-size:clamp(6rem,20vw,10rem);
+    font-weight:800;color:transparent;
+    background:linear-gradient(135deg,#00C9A7,#2E75B6);
+    -webkit-background-clip:text;background-clip:text;
+    line-height:1;letter-spacing:-4px;
+    margin-bottom:0;
+  }
+  .err-title{
+    font-size:clamp(1.4rem,3vw,2rem);
+    font-weight:700;color:#fff;
+    margin:0.5rem 0 1rem;
+  }
+  .err-desc{
+    color:rgba(255,255,255,0.65);
+    font-size:1rem;line-height:1.7;
+    margin-bottom:2rem;max-width:420px;margin-left:auto;margin-right:auto;
+  }
+  .err-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .err-links{
+    display:flex;gap:1.5rem;justify-content:center;
+    flex-wrap:wrap;margin-top:2.5rem;
+  }
+  .err-link{
+    color:rgba(255,255,255,0.5);
+    font-size:0.85rem;text-decoration:none;
+    transition:color 0.2s;
+  }
+  .err-link:hover{color:var(--accent)}
+  /* Floating particles */
+  .particle{
+    position:absolute;border-radius:50%;
+    background:rgba(0,201,167,0.12);
+    animation:float-p linear infinite;
+  }
+  @keyframes float-p{
+    0%{transform:translateY(110vh) rotate(0deg);opacity:0}
+    10%{opacity:1}
+    90%{opacity:1}
+    100%{transform:translateY(-10vh) rotate(720deg);opacity:0}
+  }
+</style>
+</head>
+<body>
+
+<main class="page-404">
+  <div class="hero-grid"></div>
+
+  <!-- Floating particles -->
+  <div class="particle" style="width:80px;height:80px;left:10%;animation-duration:14s;animation-delay:0s"></div>
+  <div class="particle" style="width:40px;height:40px;left:30%;animation-duration:10s;animation-delay:3s"></div>
+  <div class="particle" style="width:60px;height:60px;left:70%;animation-duration:16s;animation-delay:1s"></div>
+  <div class="particle" style="width:30px;height:30px;left:85%;animation-duration:12s;animation-delay:5s"></div>
+  <div class="particle" style="width:50px;height:50px;left:55%;animation-duration:18s;animation-delay:2s"></div>
+
+  <div class="err-inner">
+
+    <!-- Logo -->
+    <a href="index.html" style="display:inline-flex;align-items:center;gap:10px;text-decoration:none;margin-bottom:2.5rem">
+      <span style="width:42px;height:42px;background:linear-gradient(135deg,#00C9A7,#2E75B6);border-radius:11px;display:flex;align-items:center;justify-content:center;color:#0D1F3C;font-weight:900;font-size:0.9rem">AA</span>
+      <span style="color:rgba(255,255,255,0.8);font-weight:700;font-size:0.95rem">Abdullah Ashan</span>
+    </a>
+
+    <div class="err-code">404</div>
+    <h1 class="err-title">Page Not Found</h1>
+    <p class="err-desc">The page you're looking for doesn't exist or has been moved. Let's get you back on track.</p>
+
+    <div class="err-btns">
+      <a href="index.html" class="btn-primary" style="background:var(--accent);color:var(--navy)">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        Back to Home
+      </a>
+      <a href="index.html#portfolio" class="btn-outline" style="border-color:rgba(255,255,255,0.25);color:rgba(255,255,255,0.8)">View Projects</a>
+    </div>
+
+    <div class="err-links">
+      <a href="index.html#about" class="err-link">About</a>
+      <a href="index.html#experience" class="err-link">Experience</a>
+      <a href="index.html#certifications" class="err-link">Certifications</a>
+      <a href="index.html#contact" class="err-link">Contact</a>
+    </div>
+
+  </div>
+</main>
+
+<script src="assets/scripts.js"></script>
+</body>
+</html>

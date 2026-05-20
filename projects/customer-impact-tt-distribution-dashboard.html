@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Customer Impact & TT Distribution Dashboard — Abdullah Ahmed Ashan</title>
+
+<!-- SEO -->
+<meta name="description" content="Case study: Identifies most-impacted customers based on fault recurrence and call repetition — serving operations and escalation simultaneously.">
+<meta name="author" content="Abdullah Ahmed Ashan">
+<meta name="robots" content="index, follow">
+
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="og:title" content="Customer Impact & TT Distribution Dashboard — Case Study">
+<meta property="og:description" content="Identifies most-impacted customers based on fault recurrence and call repetition — serving operations and escalation simultaneously.">
+
+<!-- Theme color -->
+<meta name="theme-color" content="#0D1F3C" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D1117" media="(prefers-color-scheme: dark)">
+
+<!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D1F3C'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='32' font-weight='800' fill='%2300C9A7' text-anchor='middle'%3EAA%3C/text%3E%3C/svg%3E">
+
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+
+<!-- TOP NAV -->
+<header id="top-nav" class="scrolled" role="banner">
+  <a href="../index.html" class="nav-logo" aria-label="Abdullah Ahmed Ashan - Home">
+    <span class="nav-logo-mark">AA</span>
+    <span>Abdullah Ashan</span>
+  </a>
+  <button class="nav-burger" id="nav-burger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+      <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+    </svg>
+  </button>
+  <nav aria-label="Primary navigation">
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../index.html#about" data-i18n-ar="من أنا">About</a></li>
+      <li><a href="../index.html#skills" data-i18n-ar="المهارات">Skills</a></li>
+      <li><a href="../index.html#experience" data-i18n-ar="الخبرة">Experience</a></li>
+      <li><a href="../index.html#portfolio" data-i18n-ar="المشاريع">Portfolio</a></li>
+      <li><a href="../index.html#certifications" data-i18n-ar="الشهادات">Certifications</a></li>
+      <li><a href="../index.html#contact" data-i18n-ar="تواصل">Contact</a></li>
+      <li><a href="#" class="nav-cta" onclick="window.print();return false;" aria-label="Download CV as PDF">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true" style="display:inline-block;vertical-align:-2px;margin-right:4px"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        <span data-i18n-ar="تحميل السيرة">Download CV</span>
+      </a></li>
+    </ul>
+  </nav>
+</header>
+
+<button id="lang-toggle" onclick="toggleLang()" aria-label="Switch language" title="تغيير اللغة / Switch Language">
+  <span id="lang-icon">AR</span>
+</button>
+
+<button id="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode">
+  <span id="toggle-icon">🌙</span>
+  <div class="toggle-track"><div class="toggle-thumb"></div></div>
+</button>
+
+<!-- PROJECT HERO -->
+<section class="project-hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="project-hero-inner">
+    <a href="../index.html#portfolio" class="project-back" aria-label="Back to portfolio">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+      All Projects
+    </a>
+    <div class="project-badges">
+      <span class="project-badge year">2022</span>
+      <span class="project-badge">
+        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+        Microsoft Excel
+      </span>
+      <span class="project-badge commended">⭐ Management Commended</span>
+    </div>
+    <h1 class="project-title">Customer Impact & TT Distribution Dashboard</h1>
+    <p class="project-subtitle">Identifies most-impacted customers based on fault recurrence and call repetition — serving operations and escalation simultaneously.</p>
+    <div class="project-meta-row">
+      <div class="project-meta-item">
+        <span class="project-meta-label" data-i18n-ar="الدور">Role</span>
+        <span class="project-meta-val" data-i18n-ar="محلل بيانات أول">Senior Data Analyst</span>
+      </div>
+      <div class="project-meta-item">
+        <span class="project-meta-label" data-i18n-ar="الجهة">Organization</span>
+        <span class="project-meta-val" data-i18n-ar="STC Solutions، الرياض">STC Solutions, Riyadh</span>
+      </div>
+      <div class="project-meta-item">
+        <span class="project-meta-label" data-i18n-ar="السنة">Year</span>
+        <span class="project-meta-val">2022</span>
+      </div>
+      <div class="project-meta-item">
+        <span class="project-meta-label" data-i18n-ar="الأداة الرئيسية">Primary Tool</span>
+        <span class="project-meta-val">Microsoft Excel</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECT CONTENT -->
+<main class="project-content">
+
+  <section class="project-section reveal">
+    <h2 data-i18n-ar="نظرة عامة">Overview</h2>
+    <p data-i18n-ar="لوحة Microsoft Excel تُصنّف العملاء حسب درجة التأثر بالأعطال — تربط تكرار الأعطال، وعدد مكالمات الإعادة، وارتباط الانقطاعات الكبرى بالعميل — لتمكين التدخل الاستباقي على الحسابات الأعلى خطورة.">Built to identify and prioritize the most impacted customers based on fault recurrence, repeated customer calls, and tickets linked to major outages. Provides full view of Provided Services, TT Distribution by Section (Fixed 85% / Data 15%), and Customer Segment Value (Platinum, Bronze, Silver, Gold). Serves two departments simultaneously — operations center and escalation team — enabling high-level management escalation to accelerate resolution. Officially commended by management.</p>
+  </section>
+
+  <section class="project-section reveal">
+    <h2 data-i18n-ar="التحدي">The Challenge</h2>
+    <p data-i18n-ar="كانت الأعطال المتكررة ومكالمات العملاء المتعددة تُضخّم تكاليف الدعم خفيةً، دون وجود رؤية موحدة تُحدد أكثر العملاء تضررًا أو الخدمات المسببة للمشكلة أو العلاقة بالانقطاعات الكبرى.">Recurring faults and repeat customer calls were quietly inflating support cost and damaging the experience of high-value customer segments, yet there was no consolidated view to identify which customers were being most impacted, by which services, or how this correlated with major outages.</p>
+  </section>
+
+  <section class="project-section reveal">
+    <h2 data-i18n-ar="المنهجية">My Approach</h2>
+    <p data-i18n-ar="بنيت نموذج Microsoft Excel يربط تكرار الأعطال، وعدد مكالمات الإعادة، وارتباط الانقطاعات الكبرى على مستوى العميل، ثم يرتبهم وفق درجة تأثر محسوبة. تكشف اللوحة الخدمات المُقدَّمة وتوزيع TT لكل عميل وقيمة الشريحة وتاريخ التصعيد.">I built a Microsoft Excel model that joins fault recurrence, repeat-call counts, and major-outage linkage at the customer level, then ranks customers by an impact score. The dashboard surfaces Provided Services, TT distribution per customer, segment value, and escalation history so the operations team can intervene proactively on the highest-risk accounts.</p>
+  </section>
+
+  <section class="project-section reveal">
+    <h2 data-i18n-ar="الأدوات والتقنيات">Tools &amp; Stack</h2>
+    <p data-i18n-ar="بُنيت الحلول باستخدام المجموعة التقنية التالية:">The solution was built around the following technical stack:</p>
+    <div class="tool-stack">
+        <span class="tool-pill primary">Microsoft Excel<span style="opacity:.7;font-weight:400;margin-left:6px">— Advanced formulas, PivotTables &amp; conditional formatting</span></span>
+        <span class="tool-pill">Power Query (M)<span style="opacity:.7;font-weight:400;margin-left:6px">— Data preparation & transformation</span></span>
+        <span class="tool-pill">Advanced Formulas<span style="opacity:.7;font-weight:400;margin-left:6px">— Lookup, INDEX/MATCH, dynamic arrays</span></span>
+        <span class="tool-pill">Data Modeling<span style="opacity:.7;font-weight:400;margin-left:6px">— Structured data tables &amp; relational layouts</span></span>
+    </div>
+  </section>
+
+  <section class="project-section reveal">
+    <h2 data-i18n-ar="الميزات الرئيسية">Key Features</h2>
+    <ul>
+        <li data-i18n-ar="تصنيف العملاء بدرجة تأثر محسوبة تجمع الأعطال والمكالمات والانقطاعات.">Built to identify and prioritize the most impacted customers based on fault recurrence, repeated customer calls, and tickets linked to major outages.</li>
+        <li data-i18n-ar="ربط تكرار الأعطال بمكالمات الإعادة وارتباط الانقطاعات الكبرى.">Provides full view of Provided Services, TT Distribution by Section (Fixed 85% / Data 15%), and Customer Segment Value (Platinum, Bronze, Silver, Gold).</li>
+        <li data-i18n-ar="عرض الخدمات المُقدَّمة وتوزيع TT وقيمة الشريحة لكل عميل.">Serves two departments simultaneously — operations center and escalation team — enabling high-level management escalation to accelerate resolution.</li>
+        <li data-i18n-ar="تحديد أعلى الحسابات خطورة لتدخل استباقي قبل التصعيد.">Officially commended by management.</li>
+    </ul>
+  </section>
+
+  <section class="project-section reveal">
+    <h2 data-i18n-ar="معاينة اللوحة">Dashboard Preview</h2>
+    <div class="confidential-note">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+      Confidential — dashboard content is permanently blurred to protect sensitive internal data, names, and identifiers.
+    </div>
+    <div class="project-screenshot">
+      <img src="images/customer-impact-tt-distribution-dashboard.jpg" alt="Customer Impact & TT Distribution Dashboard dashboard preview (confidential)" id="ss-img">
+      <div class="project-screenshot-watermark"><span>CONFIDENTIAL</span></div>
+      <div class="project-screenshot-caption">Microsoft Excel · 2022 · Dashboard screenshot permanently blurred to protect sensitive internal data.</div>
+    </div>
+  </section>
+
+  <section class="project-section reveal">
+    <h2 data-i18n-ar="الأثر والنتائج">Impact &amp; Outcomes</h2>
+    <p data-i18n-ar="أصبح فريق العمليات قادرًا على التدخل الاستباقي في الحسابات الأعلى تأثرًا قبل التصعيد، مما يحمي قيمة العلاقة وأداء مستوى الخدمة في الشرائح الأكثر أهمية.">This dashboard was formally commended by management for the visibility it unlocked and the decisions it accelerated — a recognition of the cross-operator (or cross-segment) insight that had previously required manual reconciliation across separate sources.</p>
+  </section>
+
+</main>
+
+<!-- RELATED PROJECTS -->
+<section id="related">
+  <div class="related-inner">
+    <h2 data-i18n-ar="مشاريع مرتبطة">Related Case Studies</h2>
+    <div class="related-grid">
+        <a class="related-card" href="operations-center-dashboard.html">
+          <div class="r-tool">Microsoft Excel · 2023</div>
+          <div class="r-title">Operations Center Dashboard</div>
+          <div class="r-arrow" data-i18n-ar="عرض الدراسة ←">View case study →</div>
+        </a>
+        <a class="related-card" href="tts-distribution-by-region-saudi-arabia.html">
+          <div class="r-tool">Microsoft Excel · 2022</div>
+          <div class="r-title">TTs Distribution by Region — Saudi Arabia</div>
+          <div class="r-arrow" data-i18n-ar="عرض الدراسة ←">View case study →</div>
+        </a>
+        <a class="related-card" href="all-product-service-tt-analytics.html">
+          <div class="r-tool">Microsoft Excel · 2022</div>
+          <div class="r-title">All Product Service — TT Analytics</div>
+          <div class="r-arrow" data-i18n-ar="عرض الدراسة ←">View case study →</div>
+        </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="project-cta">
+  <h2 data-i18n-ar="هل تبحث عن تعاون؟">Interested in working together?</h2>
+  <p data-i18n-ar="منفتح على الفرص الجديدة والتعاون في مجال البيانات.">Open to new opportunities, collaborations, and challenges in data &amp; analytics.</p>
+  <div class="cta-buttons">
+    <a href="mailto:y.fa@hotmail.com" class="btn-primary" style="background:var(--accent);color:var(--navy)">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      Email Me
+    </a>
+    <a href="../index.html#portfolio" class="btn-outline" data-i18n-ar="جميع المشاريع">View All Projects</a>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 Abdullah Ahmed Ashan · Senior Data &amp; Operations Analyst · Riyadh, Saudi Arabia
+</footer>
+
+<script src="../assets/scripts.js"></script>
+</body>
+</html>
