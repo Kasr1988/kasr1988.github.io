@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdullah Ahmed Ashan — Senior Data & Operations Analyst</title>
+<meta name="description" content="Senior Data & Operations Analyst at STC Solutions, Riyadh. 9+ years in telecom data analytics, predictive modeling, Power BI, SQL, and Python.">
+<meta name="author" content="Abdullah Ahmed Ashan">
+<link rel="canonical" href="https://kasr1988.github.io/">
+<meta property="og:title" content="Abdullah Ahmed Ashan — Senior Data & Operations Analyst">
+<meta property="og:description" content="9+ years transforming complex data into strategic business decisions in the telecom sector.">
+<meta property="og:url" content="https://kasr1988.github.io/">
+<meta property="og:image" content="https://kasr1988.github.io/assets/profile.jpg">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307101E'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='28' font-weight='400' fill='%2300E5C8' text-anchor='middle'%3EAA%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ══════════════════════════════════════
+   TOKENS
+══════════════════════════════════════ */
+:root {
+  --bg:       #07101E;
+  --surface:  #0D1A2D;
+  --surface2: #112236;
+  --accent:   #00E5C8;
+  --accent2:  #00cdb5;
+  --gold:     #E8A34B;
+  --text:     #F0EBE0;
+  --muted:    rgba(240,235,224,0.55);
+  --border:   rgba(240,235,224,0.08);
+  --serif:    'Playfair Display', Georgia, serif;
+  --sans:     'DM Sans', system-ui, sans-serif;
+  --mono:     'DM Mono', monospace;
+}
+
+/* ══════════════════════════════════════
+   LIGHT MODE TOKENS
+══════════════════════════════════════ */
+[data-theme="light"] {
+  --bg:       #F5F0E8;
+  --surface:  #FFFCF5;
+  --surface2: #EDE8DA;
+  --text:     #0D1A2D;
+  --muted:    rgba(13,26,45,0.55);
+  --border:   rgba(13,26,45,0.1);
+  --accent:   #00927E;
+  --accent2:  #007B6C;
+  --gold:     #B5701F;
+}
+[data-theme="light"] body { background:var(--bg); color:var(--text); }
+[data-theme="light"] nav  { background:rgba(245,240,232,0.85); }
+[data-theme="light"] #side-nav { background:rgba(245,240,232,0.93); }
+[data-theme="light"] .hero-bg-lines {
+  background-image:
+    linear-gradient(rgba(0,146,126,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,146,126,0.05) 1px, transparent 1px);
+}
+[data-theme="light"] .hero-bg-glow  { background:radial-gradient(circle, rgba(0,146,126,0.08) 0%, transparent 65%); }
+[data-theme="light"] .hero-bg-glow2 { background:radial-gradient(circle, rgba(181,112,31,0.06) 0%, transparent 65%); }
+[data-theme="light"] .hero-desc { color:rgba(13,26,45,0.65); }
+[data-theme="light"] .photo-caption { background:linear-gradient(transparent, rgba(245,240,232,0.95)); }
+[data-theme="light"] .about-right p { color:rgba(13,26,45,0.65); }
+[data-theme="light"] .form-group input,
+[data-theme="light"] .form-group textarea { color:var(--text); }
+[data-theme="light"] .form-group input::placeholder,
+[data-theme="light"] .form-group textarea::placeholder { color:rgba(13,26,45,0.3); }
+[data-theme="light"] #theme-btn { color:var(--accent); border-color:rgba(0,146,126,0.25); }
+[data-theme="light"] .exp-desc,
+[data-theme="light"] .exp-bullets li { color:rgba(13,26,45,0.55); }
+[data-theme="light"] .contact-left p { color:rgba(13,26,45,0.6); }
+[data-theme="light"] #modal-box { background:var(--surface); }
+
+/* ══════════════════════════════════════
+   RESET & BASE
+══════════════════════════════════════ */
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+a { text-decoration:none; color:inherit; }
+img { max-width:100%; }
+button { font-family:inherit; cursor:pointer; }
+:focus-visible { outline:2px solid var(--accent); outline-offset:3px; border-radius:3px; }
+
+::-webkit-scrollbar { width:3px; }
+::-webkit-scrollbar-thumb { background:var(--accent); border-radius:2px; }
+
+/* ══════════════════════════════════════
+   NAV
+══════════════════════════════════════ */
+nav {
+  position:fixed; top:0; left:0; right:0; z-index:200;
+  display:flex; align-items:center; justify-content:space-between;
+  padding:1.25rem 5%;
+  background:rgba(7,16,30,0.7);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--border);
+  transition:background 0.3s;
+}
+.nav-logo {
+  font-family:var(--serif);
+  font-size:1.1rem; color:var(--text);
+  letter-spacing:-0.01em;
+}
+.nav-logo span { color:var(--accent); }
+.nav-links { display:flex; align-items:center; gap:0.25rem; list-style:none; }
+.nav-links a {
+  color:var(--muted); font-size:0.82rem; font-weight:400;
+  padding:6px 14px; border-radius:100px;
+  transition:all 0.2s; letter-spacing:0.02em;
+}
+.nav-links a:hover { color:var(--text); background:rgba(255,255,255,0.06); }
+.nav-cta {
+  background:var(--accent) !important; color:var(--bg) !important;
+  font-weight:500 !important;
+}
+.nav-cta:hover { background:var(--accent2) !important; }
+
+.nav-burger {
+  display:none; background:transparent; border:none;
+  color:var(--text); padding:6px; border-radius:6px;
+}
+.nav-burger:hover { background:rgba(255,255,255,0.06); }
+
+/* Lang & theme toggles */
+#lang-btn, #theme-btn {
+  position:fixed; bottom:1.5rem; z-index:300;
+  background:rgba(13,26,45,0.85);
+  border:1px solid var(--border);
+  border-radius:100px; padding:6px 14px;
+  font-size:0.72rem; font-weight:500; letter-spacing:0.08em;
+  color:var(--muted); backdrop-filter:blur(10px);
+  transition:all 0.2s;
+}
+#lang-btn { left:1.5rem; }
+#theme-btn { left:5.5rem; color:var(--accent); border-color:rgba(0,229,200,0.2); }
+#lang-btn:hover, #theme-btn:hover { color:var(--text); border-color:rgba(240,235,224,0.2); }
+
+/* ── Left Sidebar Nav ── */
+#side-nav {
+  position:fixed; top:0; left:0; bottom:0;
+  width:140px; z-index:300;
+  display:flex; flex-direction:column;
+  justify-content:center;
+  background:rgba(7,16,30,0.88);
+  backdrop-filter:blur(20px);
+  border-right:1px solid var(--border);
+  padding:2rem 0;
+}
+.snav-logo {
+  font-family:var(--serif); font-size:0.85rem;
+  color:var(--text); padding:0 1.25rem 2rem;
+  border-bottom:1px solid var(--border);
+  margin-bottom:1rem; letter-spacing:-0.01em;
+  line-height:1.3;
+}
+.snav-logo span { color:var(--accent); display:block; }
+.snav-dot-btn {
+  display:flex; align-items:center; gap:9px;
+  padding:0.55rem 1.25rem;
+  background:transparent; border:none; border:0;
+  cursor:pointer; position:relative;
+  transition:all 0.18s; white-space:nowrap;
+  border-left:2px solid transparent;
+  width:100%;
+}
+.snav-dot-btn:hover { background:rgba(255,255,255,0.04); }
+.snav-dot-btn.active {
+  border-left-color:var(--accent);
+  background:rgba(0,229,200,0.05);
+}
+.snav-dot-btn svg {
+  width:12px; height:12px; color:var(--muted);
+  flex-shrink:0; transition:color 0.18s;
+}
+.snav-dot-btn:hover svg,
+.snav-dot-btn.active svg { color:var(--accent); }
+.snav-tip {
+  font-size:0.68rem; font-weight:400;
+  letter-spacing:0.07em; text-transform:uppercase;
+  color:var(--muted); transition:color 0.18s;
+}
+.snav-dot-btn:hover .snav-tip,
+.snav-dot-btn.active .snav-tip { color:var(--text); }
+
+/* ══════════════════════════════════════
+   HERO
+══════════════════════════════════════ */
+#hero {
+  min-height:100vh;
+  display:grid; grid-template-columns:1fr 0.55fr;
+  align-items:center;
+  padding:80px 5% 0;
+  position:relative; overflow:hidden;
+}
+.hero-bg-lines {
+  position:absolute; inset:0; pointer-events:none;
+  background-image:
+    linear-gradient(rgba(0,229,200,0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,229,200,0.035) 1px, transparent 1px);
+  background-size:80px 80px;
+}
+.hero-bg-glow {
+  position:absolute; width:700px; height:700px; pointer-events:none;
+  background:radial-gradient(circle, rgba(0,229,200,0.07) 0%, transparent 65%);
+  top:-15%; right:5%;
+}
+.hero-bg-glow2 {
+  position:absolute; width:400px; height:400px; pointer-events:none;
+  background:radial-gradient(circle, rgba(232,163,75,0.05) 0%, transparent 65%);
+  bottom:10%; left:5%;
+}
+
+.hero-left { position:relative; z-index:2; padding:4rem 0; }
+.hero-eyebrow {
+  display:inline-flex; align-items:center; gap:10px;
+  border:1px solid rgba(0,229,200,0.25);
+  padding:6px 14px; border-radius:100px;
+  font-size:0.72rem; font-weight:500;
+  letter-spacing:0.12em; text-transform:uppercase;
+  color:var(--accent); margin-bottom:2.5rem;
+}
+.hero-eyebrow::before {
+  content:''; width:6px; height:6px; border-radius:50%;
+  background:var(--accent);
+  animation:pulse-dot 2s ease infinite;
+}
+@keyframes pulse-dot { 0%,100%{opacity:1} 50%{opacity:0.3} }
+
+h1.hero-name {
+  font-family:var(--serif);
+  font-size:clamp(3.5rem,7vw,6.5rem);
+  font-weight:400; line-height:1;
+  letter-spacing:-0.03em; color:var(--text);
+  margin-bottom:1.5rem;
+}
+h1.hero-name em { font-style:normal; color:var(--accent); display:block; }
+
+.hero-title {
+  font-size:0.88rem; font-weight:400;
+  color:var(--muted); letter-spacing:0.12em; text-transform:uppercase;
+  margin-bottom:2rem;
+  display:flex; align-items:center; gap:12px;
+}
+.hero-title::before { display:none; }
+
+.hero-desc {
+  font-size:1.05rem; color:rgba(240,235,224,0.7);
+  line-height:1.8; max-width:520px;
+  margin-bottom:3rem; font-weight:300;
+}
+
+.hero-stats {
+  display:flex; gap:3rem;
+  padding:2rem 0;
+  margin-bottom:2.5rem; flex-wrap:wrap;
+}
+.stat-num {
+  font-family:var(--mono); font-size:2.4rem; font-weight:500;
+  color:var(--text); line-height:1; margin-bottom:4px;
+}
+.stat-num span { color:var(--accent); }
+.stat-label {
+  font-size:0.72rem; letter-spacing:0.1em;
+  text-transform:uppercase; color:var(--muted);
+}
+
+.hero-btns { display:flex; gap:12px; flex-wrap:wrap; }
+.btn-primary {
+  display:inline-flex; align-items:center; gap:8px;
+  background:var(--accent); color:var(--bg);
+  font-family:var(--sans); font-size:0.88rem; font-weight:500;
+  padding:12px 24px; border-radius:6px; border:none;
+  transition:all 0.2s; letter-spacing:0.02em;
+}
+.btn-primary:hover { background:var(--accent2); transform:translateY(-2px); }
+.btn-outline {
+  display:inline-flex; align-items:center; gap:8px;
+  background:transparent; color:var(--text);
+  font-family:var(--sans); font-size:0.88rem; font-weight:400;
+  padding:12px 24px; border-radius:6px;
+  border:1px solid rgba(240,235,224,0.2);
+  transition:all 0.2s; letter-spacing:0.02em;
+}
+.btn-outline:hover { border-color:rgba(240,235,224,0.45); background:rgba(255,255,255,0.04); }
+
+/* Hero photo */
+.hero-right {
+  position:relative; z-index:2;
+  display:flex; align-items:center; justify-content:center;
+  padding:4rem 0 4rem 3rem;
+}
+.photo-frame { position:relative; width:340px; }
+.photo-border {
+  position:absolute; top:-16px; right:-16px;
+  width:100%; height:100%;
+  border:1px solid rgba(0,229,200,0.2);
+  border-radius:4px; z-index:0;
+}
+.photo-img {
+  width:340px; height:420px;
+  object-fit:cover; object-position:top center;
+  border-radius:4px; position:relative; z-index:1;
+  display:block; filter:grayscale(12%) contrast(1.05);
+}
+.photo-caption {
+  position:absolute; bottom:0; left:0; right:0;
+  background:linear-gradient(transparent, rgba(7,16,30,0.95));
+  padding:3rem 1.25rem 1.25rem;
+  border-radius:0 0 4px 4px; z-index:2;
+}
+.photo-caption .pc-role {
+  font-size:0.72rem; letter-spacing:0.12em; text-transform:uppercase;
+  color:var(--accent); margin-bottom:4px;
+}
+.photo-caption .pc-company { font-family:var(--serif); font-size:1.05rem; color:var(--text); }
+.photo-tag {
+  position:absolute; top:1.25rem; left:-1.25rem;
+  background:var(--gold); color:var(--bg);
+  font-size:0.65rem; font-weight:500;
+  letter-spacing:0.1em; text-transform:uppercase;
+  padding:5px 10px; border-radius:3px;
+  writing-mode:vertical-rl; text-orientation:mixed; z-index:3;
+}
+
+/* ══════════════════════════════════════
+   SKILLS TICKER
+══════════════════════════════════════ */
+.ticker-wrap {
+  overflow:hidden; padding:1.25rem 0;
+  background:var(--surface);
+  border-top:1px solid var(--border);
+  border-bottom:1px solid var(--border);
+}
+.ticker { display:flex; animation:ticker-scroll 28s linear infinite; width:max-content; }
+@keyframes ticker-scroll { from{transform:translateX(0)} to{transform:translateX(-50%)} }
+.ticker-item {
+  display:inline-flex; align-items:center; gap:0.6rem;
+  padding:0 2rem;
+  font-size:0.76rem; font-weight:400;
+  letter-spacing:0.08em; text-transform:uppercase;
+  color:var(--muted); white-space:nowrap;
+}
+.ticker-item .dot { width:4px; height:4px; border-radius:50%; background:var(--accent); flex-shrink:0; }
+
+/* ══════════════════════════════════════
+   SECTION SHARED
+══════════════════════════════════════ */
+.section-index {
+  font-family:var(--mono); font-size:0.72rem;
+  color:var(--accent); letter-spacing:0.1em;
+  display:block; margin-bottom:1.5rem;
+}
+.section-h {
+  font-family:var(--serif); font-size:clamp(2.2rem,4vw,3.5rem);
+  font-weight:400; line-height:1.1; letter-spacing:-0.02em;
+  color:var(--text); opacity:0.42;
+}
+.section-h em {
+  font-style:normal;
+  color:var(--accent);
+  opacity:0.75;
+  font-weight:400;
+  letter-spacing:0.01em;
+}
+
+/* ══════════════════════════════════════
+   ABOUT
+══════════════════════════════════════ */
+#about {
+  padding:7rem 5%;
+  display:grid; grid-template-columns:1fr 1.4fr;
+  gap:6rem; align-items:start;
+  border-top:1px solid var(--border);
+}
+.about-right p {
+  font-size:1rem; color:rgba(240,235,224,0.7);
+  line-height:1.85; margin-bottom:1.5rem; font-weight:300;
+}
+.about-right p strong { color:var(--text); font-weight:500; }
+.about-chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:2rem; }
+.about-chip {
+  background:rgba(0,229,200,0.07); border:1px solid rgba(0,229,200,0.15);
+  color:var(--accent); font-size:0.75rem; font-weight:500;
+  padding:6px 14px; border-radius:4px; letter-spacing:0.04em;
+}
+
+/* Info cards */
+.info-list { display:flex; flex-direction:column; gap:1px; margin-top:2.5rem; border:1px solid var(--border); border-radius:6px; overflow:hidden; }
+.info-row {
+  display:flex; align-items:center; gap:1rem;
+  padding:0.85rem 1.25rem; background:var(--surface);
+  font-size:0.85rem;
+  border-bottom:1px solid var(--border);
+  transition:background 0.15s;
+}
+.info-row:last-child { border-bottom:none; }
+.info-row:hover { background:var(--surface2); }
+.info-row svg { width:14px; height:14px; color:var(--accent); flex-shrink:0; }
+.info-row-label { color:var(--muted); font-size:0.72rem; letter-spacing:0.06em; min-width:80px; text-transform:uppercase; }
+.info-row-val { color:var(--text); font-weight:400; }
+
+/* ══════════════════════════════════════
+   ACCOMPLISHMENTS
+══════════════════════════════════════ */
+#accomplishments {
+  padding:7rem 5%;
+  border-top:1px solid var(--border);
+  background:var(--surface);
+}
+.acc-grid {
+  display:grid; grid-template-columns:repeat(4,1fr);
+  gap:1px; background:var(--border);
+  border:1px solid var(--border); border-radius:6px; overflow:hidden;
+  margin-top:3rem;
+}
+.acc-card {
+  background:var(--surface); padding:2rem 1.75rem;
+  transition:background 0.2s;
+}
+.acc-card:hover { background:var(--surface2); }
+.acc-icon { font-size:1.4rem; margin-bottom:1.25rem; }
+.acc-num {
+  font-family:var(--mono); font-size:2.2rem; font-weight:500;
+  color:var(--accent); line-height:1; margin-bottom:0.4rem;
+}
+.acc-label { font-size:0.88rem; font-weight:500; color:var(--text); margin-bottom:0.5rem; }
+.acc-desc { font-size:0.78rem; color:var(--muted); line-height:1.6; }
+
+/* ══════════════════════════════════════
+   EXPERIENCE
+══════════════════════════════════════ */
+#experience {
+  padding:7rem 5%;
+  border-top:1px solid var(--border);
+}
+.exp-row {
+  display:grid; grid-template-columns:200px 1fr;
+  gap:3rem; padding:2.5rem 0;
+  border-top:1px solid var(--border);
+  transition:background 0.15s;
+}
+.exp-row:last-child { border-bottom:1px solid var(--border); }
+.exp-period {
+  font-family:var(--mono); font-size:0.78rem;
+  color:var(--muted); letter-spacing:0.04em; padding-top:3px;
+}
+.exp-title { font-size:1.05rem; font-weight:500; color:var(--text); margin-bottom:4px; }
+.exp-company {
+  font-family:var(--serif); font-size:1rem; font-style:italic;
+  color:var(--accent); margin-bottom:1rem;
+}
+.exp-desc { font-size:0.88rem; color:var(--muted); line-height:1.7; }
+.exp-bullets { list-style:none; margin-top:0.75rem; }
+.exp-bullets li {
+  position:relative; padding-left:1rem;
+  font-size:0.85rem; color:var(--muted); line-height:1.7; margin-bottom:0.3rem;
+}
+.exp-bullets li::before { content:'—'; position:absolute; left:0; color:var(--accent); font-size:0.7rem; top:4px; }
+.exp-bullets li strong { color:var(--text); font-weight:500; }
+.exp-badge {
+  display:inline-block; background:rgba(0,229,200,0.1);
+  border:1px solid rgba(0,229,200,0.2);
+  color:var(--accent); font-size:0.65rem; font-weight:500;
+  letter-spacing:0.08em; text-transform:uppercase;
+  padding:2px 8px; border-radius:3px; margin-left:0.5rem;
+}
+
+/* ══════════════════════════════════════
+   CERTIFICATIONS
+══════════════════════════════════════ */
+#certifications {
+  padding:7rem 5%;
+  border-top:1px solid var(--border);
+  background:var(--surface);
+}
+.badge-wall {
+  display:flex; flex-wrap:wrap; gap:1rem; margin-bottom:3.5rem;
+}
+.badge-item { position:relative; }
+.badge-img {
+  width:80px; height:80px; object-fit:contain; border-radius:6px;
+  border:1px solid var(--border); display:block;
+  filter:grayscale(20%);
+  transition:filter 0.2s, transform 0.2s;
+}
+.badge-item:hover .badge-img { filter:none; transform:scale(1.08); }
+.badge-tooltip {
+  position:absolute; bottom:calc(100% + 6px); left:50%;
+  transform:translateX(-50%);
+  background:var(--surface2); color:var(--text);
+  font-size:0.65rem; font-weight:400; letter-spacing:0.04em;
+  padding:4px 10px; border-radius:4px; white-space:nowrap;
+  opacity:0; pointer-events:none;
+  transition:opacity 0.15s;
+  border:1px solid var(--border); z-index:10;
+  max-width:180px; white-space:normal; text-align:center;
+}
+.badge-item:hover .badge-tooltip { opacity:1; }
+
+.cert-grid {
+  display:grid; grid-template-columns:repeat(2,1fr);
+  gap:1px; background:var(--border);
+  border:1px solid var(--border); border-radius:6px; overflow:hidden;
+}
+.cert-group { background:var(--bg); padding:2rem; }
+.cert-group-head {
+  font-size:0.72rem; font-weight:500;
+  letter-spacing:0.1em; text-transform:uppercase;
+  color:var(--accent); margin-bottom:1.25rem;
+  display:flex; align-items:center; gap:0.75rem;
+}
+.cert-group-head::after { content:''; flex:1; height:1px; background:var(--border); }
+[dir="rtl"] .cert-group-head { flex-direction:row-reverse; }
+[dir="rtl"] .cert-group-head::after { display:none; }
+[dir="rtl"] .cert-group-head::before { content:''; flex:1; height:1px; background:var(--border); }
+.cert-item-row {
+  display:flex; align-items:flex-start; gap:0.75rem;
+  padding:0.6rem 0; border-bottom:1px solid var(--border);
+}
+.cert-item-row:last-child { border-bottom:none; }
+.cert-dot { width:5px; height:5px; border-radius:50%; background:var(--accent); flex-shrink:0; margin-top:6px; }
+.cert-name { font-size:0.85rem; color:var(--text); font-weight:400; line-height:1.4; }
+.cert-issuer { font-size:0.72rem; color:var(--muted); margin-top:1px; font-family:var(--mono); }
+
+/* ══════════════════════════════════════
+   PORTFOLIO / PROJECTS
+══════════════════════════════════════ */
+#portfolio {
+  padding:7rem 5%;
+  border-top:1px solid var(--border);
+}
+.portfolio-header {
+  display:flex; align-items:flex-end; justify-content:space-between;
+  margin-bottom:3rem; padding-bottom:2rem; border-bottom:1px solid var(--border);
+}
+.portfolio-count { font-family:var(--mono); font-size:0.75rem; color:var(--muted); letter-spacing:0.08em; }
+
+.projects-grid {
+  display:grid; grid-template-columns:repeat(3,1fr);
+  gap:1px; background:var(--border);
+  border:1px solid var(--border); border-radius:6px; overflow:hidden;
+}
+.project-card {
+  background:var(--bg); padding:2rem;
+  transition:background 0.2s; cursor:pointer;
+  position:relative; overflow:hidden;
+  text-decoration:none; color:inherit; display:block;
+}
+.project-card::before {
+  content:''; position:absolute; top:0; left:0; right:0; height:2px;
+  background:var(--accent); transform:scaleX(0);
+  transition:transform 0.3s ease; transform-origin:left;
+}
+.project-card:hover { background:var(--surface); }
+.project-card:hover::before { transform:scaleX(1); }
+.pc-year {
+  font-family:var(--mono); font-size:0.7rem;
+  color:var(--muted); letter-spacing:0.08em; margin-bottom:1rem;
+}
+.pc-title {
+  font-family:var(--serif); font-size:1.15rem;
+  color:var(--text); line-height:1.3; margin-bottom:0.75rem; font-weight:400;
+}
+.pc-desc { font-size:0.82rem; color:var(--muted); line-height:1.6; margin-bottom:1.25rem; }
+.pc-tag {
+  display:inline-block; background:rgba(255,255,255,0.05);
+  border:1px solid var(--border);
+  font-size:0.68rem; letter-spacing:0.06em; text-transform:uppercase;
+  color:var(--muted); padding:4px 10px; border-radius:3px;
+}
+.pc-arrow {
+  position:absolute; bottom:2rem; right:2rem;
+  width:28px; height:28px; border:1px solid var(--border);
+  border-radius:50%; display:flex; align-items:center; justify-content:center;
+  color:var(--muted); font-size:12px; transition:all 0.2s;
+}
+.project-card:hover .pc-arrow { background:var(--accent); border-color:var(--accent); color:var(--bg); }
+
+.project-card.featured {
+  grid-column:span 2; background:var(--surface);
+  display:grid; grid-template-columns:1fr auto; gap:2rem; align-items:center;
+}
+.project-card.featured .pc-title { font-size:1.5rem; margin-bottom:1rem; }
+.featured-badge {
+  background:var(--gold); color:var(--bg);
+  font-size:0.65rem; font-weight:500; letter-spacing:0.1em; text-transform:uppercase;
+  padding:4px 10px; border-radius:3px; display:inline-block; margin-bottom:1.25rem;
+}
+.featured-stat {
+  text-align:center; padding:1.5rem;
+  border:1px solid rgba(0,229,200,0.15); border-radius:6px; min-width:100px;
+}
+.fs-num { font-family:var(--mono); font-size:1.8rem; font-weight:500; color:var(--accent); line-height:1; margin-bottom:4px; }
+.fs-label { font-size:0.65rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); }
+
+/* ══════════════════════════════════════
+   EDUCATION
+══════════════════════════════════════ */
+#education {
+  padding:7rem 5%;
+  border-top:1px solid var(--border);
+  background:var(--surface);
+}
+.edu-grid {
+  display:grid; grid-template-columns:repeat(2,1fr);
+  gap:1px; background:var(--border);
+  border:1px solid var(--border); border-radius:6px; overflow:hidden;
+  margin-top:3rem;
+}
+.edu-card { background:var(--bg); padding:2rem; transition:background 0.2s; }
+.edu-card:hover { background:var(--surface2); }
+.edu-year { font-family:var(--mono); font-size:0.72rem; color:var(--accent); letter-spacing:0.08em; margin-bottom:0.75rem; }
+.edu-degree { font-family:var(--serif); font-size:1.15rem; color:var(--text); line-height:1.3; margin-bottom:0.4rem; }
+.edu-school { font-size:0.82rem; color:var(--muted); }
+
+/* ══════════════════════════════════════
+   CONTACT / FOOTER
+══════════════════════════════════════ */
+#contact {
+  padding:7rem 5%;
+  border-top:1px solid var(--border);
+  display:grid; grid-template-columns:1fr 1.2fr;
+  gap:5rem; align-items:start;
+}
+.contact-left .section-h { margin-bottom:1rem; }
+.contact-left p { font-size:1rem; color:var(--muted); line-height:1.75; font-weight:300; max-width:380px; }
+.contact-links { display:flex; flex-direction:column; gap:1px; border:1px solid var(--border); border-radius:6px; overflow:hidden; margin-top:2rem; }
+.contact-link {
+  display:flex; align-items:center; gap:0.75rem;
+  padding:0.9rem 1.25rem; background:var(--surface);
+  font-size:0.88rem; color:var(--muted);
+  border-bottom:1px solid var(--border);
+  transition:background 0.15s, color 0.15s;
+}
+.contact-link:last-child { border-bottom:none; }
+.contact-link:hover { background:var(--surface2); color:var(--text); }
+.contact-link svg { width:15px; height:15px; color:var(--accent); flex-shrink:0; }
+.contact-link .cl-arrow { margin-left:auto; font-size:0.75rem; color:var(--accent); font-family:var(--mono); letter-spacing:0.04em; }
+
+/* Contact Form */
+.contact-form {
+  display:flex; flex-direction:column; gap:1.1rem;
+}
+.form-row { display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+.form-group { display:flex; flex-direction:column; gap:6px; }
+.form-group label {
+  font-size:0.72rem; font-weight:500; letter-spacing:0.08em;
+  text-transform:uppercase; color:var(--muted);
+}
+.form-group input,
+.form-group textarea {
+  background:var(--surface); border:1px solid var(--border);
+  border-radius:4px; padding:0.75rem 1rem;
+  font-family:var(--sans); font-size:0.9rem; color:var(--text);
+  transition:border-color 0.2s, background 0.2s;
+  outline:none;
+}
+.form-group textarea { resize:vertical; min-height:120px; line-height:1.6; }
+.form-group input::placeholder,
+.form-group textarea::placeholder { color:rgba(240,235,224,0.25); }
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color:rgba(0,229,200,0.4);
+  background:var(--surface2);
+}
+.form-submit {
+  display:inline-flex; align-items:center; justify-content:center; gap:8px;
+  background:var(--accent); color:var(--bg);
+  border:none; border-radius:4px;
+  padding:0.85rem 2rem; font-family:var(--sans);
+  font-size:0.88rem; font-weight:500; letter-spacing:0.04em;
+  cursor:pointer; transition:background 0.2s, transform 0.2s;
+  align-self:flex-start;
+}
+.form-submit:hover { background:var(--accent2); transform:translateY(-1px); }
+.form-submit:disabled { opacity:0.6; cursor:not-allowed; transform:none; }
+.form-success, .form-error {
+  display:flex; align-items:center; gap:8px;
+  padding:0.75rem 1rem; border-radius:4px;
+  font-size:0.85rem; font-weight:400;
+}
+.form-success { background:rgba(0,229,200,0.1); border:1px solid rgba(0,229,200,0.2); color:var(--accent); }
+.form-error   { background:rgba(224,90,90,0.1); border:1px solid rgba(224,90,90,0.2); color:#E05A5A; }
+@media(max-width:600px) { .form-row { grid-template-columns:1fr; } }
+
+footer {
+  border-top:1px solid var(--border);
+  padding:2.5rem 5%;
+  display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem;
+}
+.footer-logo { font-family:var(--serif); font-size:1.1rem; color:var(--text); }
+.footer-logo span { color:var(--accent); }
+.footer-links { display:flex; gap:1.5rem; }
+.footer-links a { font-size:0.78rem; color:var(--muted); transition:color 0.2s; }
+.footer-links a:hover { color:var(--text); }
+.footer-copy { font-size:0.72rem; color:var(--muted); letter-spacing:0.04em; }
+
+/* ══════════════════════════════════════
+   MODAL
+══════════════════════════════════════ */
+#modal-overlay {
+  display:none; position:fixed; inset:0;
+  background:rgba(0,0,0,0.9); z-index:999;
+  align-items:center; justify-content:center; padding:2rem;
+}
+#modal-overlay.active { display:flex; }
+#modal-box {
+  background:var(--surface); border:1px solid var(--border);
+  border-radius:8px; overflow:hidden;
+  width:100%; max-width:860px; position:relative;
+}
+#modal-img-wrap { position:relative; overflow:hidden; }
+#modal-img { width:100%; display:block; filter:blur(8px) brightness(0.85); transition:filter 0.4s; }
+#modal-img.revealed { filter:none; }
+#modal-watermark {
+  position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
+  pointer-events:none; z-index:2;
+}
+#modal-watermark span {
+  color:rgba(240,235,224,0.12); font-size:clamp(2rem,8vw,5rem);
+  font-family:var(--serif); transform:rotate(-30deg); letter-spacing:0.1em; white-space:nowrap;
+}
+#modal-reveal-btn {
+  position:absolute; top:50%; left:50%; transform:translate(-50%,-50%);
+  background:var(--accent); color:var(--bg); border:none;
+  font-weight:500; font-size:0.88rem; padding:10px 22px; border-radius:6px;
+  cursor:pointer; font-family:inherit; z-index:3;
+  display:inline-flex; align-items:center; gap:8px;
+  transition:background 0.2s, transform 0.2s;
+}
+#modal-reveal-btn:hover { background:var(--accent2); transform:translate(-50%,-50%) scale(1.04); }
+#modal-reveal-btn.hidden { display:none; }
+#modal-info { padding:1.75rem 2rem; }
+#modal-tool-badge {
+  font-family:var(--mono); font-size:0.7rem; color:var(--accent);
+  letter-spacing:0.08em; margin-bottom:0.5rem;
+}
+#modal-title { font-family:var(--serif); font-size:1.5rem; color:var(--text); margin-bottom:0.75rem; }
+#modal-desc { font-size:0.9rem; color:var(--muted); line-height:1.75; }
+#modal-close {
+  position:absolute; top:1rem; right:1rem;
+  background:rgba(240,235,224,0.08); border:1px solid var(--border);
+  color:var(--text); width:32px; height:32px; border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  font-size:1rem; z-index:10; transition:background 0.2s;
+}
+#modal-close:hover { background:rgba(240,235,224,0.15); }
+
+/* ══════════════════════════════════════
+   ANIMATIONS
+══════════════════════════════════════ */
+.fade-up { opacity:0; transform:translateY(28px); transition:opacity 0.7s ease, transform 0.7s ease; }
+.fade-up.in { opacity:1; transform:translateY(0); }
+
+/* ══════════════════════════════════════
+   RESPONSIVE
+══════════════════════════════════════ */
+@media (max-width:960px) {
+  #hero { grid-template-columns:1fr; }
+  .hero-right { display:none; }
+  #about { grid-template-columns:1fr; gap:3rem; }
+  #contact { grid-template-columns:1fr; gap:3rem; }
+  .acc-grid { grid-template-columns:repeat(2,1fr); }
+  .cert-grid { grid-template-columns:1fr; }
+  .edu-grid { grid-template-columns:1fr; }
+  .projects-grid { grid-template-columns:1fr; }
+  .project-card.featured { grid-column:span 1; grid-template-columns:1fr; }
+  .exp-row { grid-template-columns:1fr; gap:0.5rem; }
+  .nav-links { display:none; }
+  .nav-burger { display:block; }
+  #side-nav { display:none !important; }
+  .hero-stats { gap:1.5rem; }
+  body { padding-left:0 !important; }
+}
+@media (min-width:961px) {
+  body { padding-left:140px; }
+  nav { left:140px; }
+}
+@media (max-width:600px) {
+  .acc-grid { grid-template-columns:1fr; }
+  #hero { padding:80px 5% 3rem; }
+}
+
+/* ══════════════════════════════════════
+   RTL FIXES
+══════════════════════════════════════ */
+[dir="rtl"] .hero-stats { direction:rtl; }
+[dir="rtl"] .exp-row { direction:rtl; }
+[dir="rtl"] .exp-bullets li { padding-left:0; padding-right:1rem; }
+[dir="rtl"] .exp-bullets li::before { left:auto; right:0; }
+[dir="rtl"] .info-row-label { text-align:right; }
+[dir="rtl"] .snav-dot-btn { flex-direction:row-reverse; border-left:none; border-right:2px solid transparent; }
+[dir="rtl"] .snav-dot-btn.active { border-right-color:var(--accent); border-left:none; }
+[dir="rtl"] .contact-link { flex-direction:row-reverse; }
+[dir="rtl"] .cl-arrow { margin-left:0; margin-right:auto; }
+[dir="rtl"] .acc-grid { direction:rtl; }
+[dir="rtl"] .portfolio-header { flex-direction:row-reverse; }
+[dir="rtl"] .hero-btns { direction:rtl; }
+/* Section layout in RTL */
+[dir="rtl"] #about { direction:rtl; }
+[dir="rtl"] #contact { direction:rtl; }
+[dir="rtl"] .section-index { text-align:right; direction:ltr; unicode-bidi:bidi-override; }
+[dir="rtl"] .portfolio-header { direction:rtl; }
+[dir="rtl"] .contact-links { direction:rtl; }
+[dir="rtl"] .info-list { direction:rtl; }
+/* Sidebar moves to RIGHT in RTL */
+[dir="rtl"] #side-nav {
+  left:auto; right:0;
+  border-right:none; border-left:1px solid var(--border);
+}
+[dir="rtl"] #lang-btn { left:1.5rem; right:auto; }
+[dir="rtl"] #theme-btn { left:5.5rem; right:auto; }
+@media (min-width:961px) {
+  [dir="rtl"] body { padding-left:0; padding-right:140px; }
+  [dir="rtl"] nav  { left:0; right:140px; }
+}
+
+/* Mobile nav */
+.nav-links.open {
+  display:flex !important; flex-direction:column;
+  position:fixed; top:0; right:0; width:75%; max-width:300px; height:100vh;
+  background:var(--surface); padding:5rem 2rem 2rem;
+  gap:4px; border-left:1px solid var(--border);
+  z-index:199;
+}
+.nav-links.open a { padding:0.75rem 1rem; border-radius:6px; font-size:0.9rem; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#hero" class="nav-logo">Abdullah <span>Ashan</span></a>
+  <button class="nav-burger" id="nav-burger" aria-label="Menu">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#about" data-en="About" data-ar="من أنا">About</a></li>
+    <li><a href="#accomplishments" data-en="Impact" data-ar="الإنجازات">Impact</a></li>
+    <li><a href="#experience" data-en="Experience" data-ar="الخبرة">Experience</a></li>
+    <li><a href="#certifications" data-en="Certs" data-ar="الشهادات">Certs</a></li>
+    <li><a href="#portfolio" data-en="Work" data-ar="المشاريع">Work</a></li>
+    <li><a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a></li>
+    <li><a href="assets/Abdullah_Ashan_CV.pdf" download class="nav-cta" data-en="Download CV ↓" data-ar="تحميل السيرة ↓">Download CV ↓</a></li>
+  </ul>
+</nav>
+
+<!-- SIDE NAV -->
+<nav id="side-nav" aria-label="Sections">
+  <div class="snav-logo">Abdullah<span>Ashan.</span></div>
+  <button class="snav-dot-btn" onclick="goTo('hero')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg><span class="snav-tip" data-en="Home" data-ar="الرئيسية">Home</span></button>
+  <button class="snav-dot-btn" onclick="goTo('about')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span class="snav-tip" data-en="About" data-ar="من أنا">About</span></button>
+  <button class="snav-dot-btn" onclick="goTo('accomplishments')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg><span class="snav-tip" data-en="Impact" data-ar="الإنجازات">Impact</span></button>
+  <button class="snav-dot-btn" onclick="goTo('experience')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg><span class="snav-tip" data-en="Experience" data-ar="الخبرة">Experience</span></button>
+  <button class="snav-dot-btn" onclick="goTo('certifications')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg><span class="snav-tip" data-en="Certs" data-ar="الشهادات">Certs</span></button>
+  <button class="snav-dot-btn" onclick="goTo('portfolio')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg><span class="snav-tip" data-en="Portfolio" data-ar="المشاريع">Portfolio</span></button>
+  <button class="snav-dot-btn" onclick="goTo('contact')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><span class="snav-tip" data-en="Contact" data-ar="تواصل">Contact</span></button>
+</nav>
+
+<!-- Controls -->
+<button id="lang-btn" onclick="toggleLang()">AR</button>
+<button id="theme-btn" onclick="toggleTheme()">☀</button>
+
+<!-- ══ HERO ══ -->
+<section id="hero">
+  <div class="hero-bg-lines"></div>
+  <div class="hero-bg-glow"></div>
+  <div class="hero-bg-glow2"></div>
+
+  <div class="hero-left">
+    <div class="hero-eyebrow" data-en="Available for new opportunities" data-ar="متاح لفرص عمل جديدة">Available for new opportunities</div>
+    <h1 class="hero-name">
+      Abdullah<br>Ahmed
+      <em>Ashan.</em>
+    </h1>
+    <p class="hero-title" data-en="Senior Data & Operations Analyst" data-ar="محلل بيانات وعمليات أول">Senior Data &amp; Operations Analyst</p>
+    <p class="hero-desc" data-en="9+ years transforming complex data into strategic business decisions in the telecommunications sector. Backed by 17+ years of professional experience across banking, government, and operations." data-ar="أكثر من 9 سنوات في تحويل البيانات المعقدة إلى قرارات استراتيجية في قطاع الاتصالات، مدعومة بـ 17+ سنة من الخبرة المهنية.">
+      9+ years transforming complex data into strategic business decisions in the telecommunications sector. Backed by 17+ years of professional experience across banking, government, and operations.
+    </p>
+    <div class="hero-stats">
+      <div><div class="stat-num">9<span>+</span></div><div class="stat-label" data-en="Years in Data" data-ar="سنوات بيانات">Years in Data</div></div>
+      <div><div class="stat-num">17<span>+</span></div><div class="stat-label" data-en="Years Career" data-ar="سنوات مسيرة">Years Career</div></div>
+      <div><div class="stat-num">25<span>%</span></div><div class="stat-label" data-en="Forecast Accuracy ↑" data-ar="دقة التنبؤ ↑">Forecast Accuracy ↑</div></div>
+      <div><div class="stat-num">12<span>+</span></div><div class="stat-label" data-en="Certifications" data-ar="شهادة">Certifications</div></div>
+    </div>
+    <div class="hero-btns">
+      <a href="#portfolio" class="btn-primary" data-en="View My Work →" data-ar="استعرض أعمالي →">View My Work →</a>
+      <a href="assets/Abdullah_Ashan_CV.pdf" download class="btn-outline" data-en="Download CV" data-ar="تحميل السيرة">Download CV</a>
+      <a href="#contact" class="btn-outline" data-en="Let's Connect" data-ar="تواصل معي">Let's Connect</a>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="photo-frame">
+      <div class="photo-border"></div>
+      <div class="photo-tag">Riyadh · SA</div>
+      <img src="assets/profile.jpg" alt="Abdullah Ahmed Ashan" class="photo-img">
+      <div class="photo-caption">
+        <div class="pc-role" data-en="Senior Analyst" data-ar="محلل أول">Senior Analyst</div>
+        <div class="pc-company" data-en="STC Solutions" data-ar="STC Solutions">STC Solutions</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SKILLS TICKER ══ -->
+<div class="ticker-wrap" aria-hidden="true">
+  <div class="ticker">
+    <div class="ticker-item"><span class="dot"></span>Microsoft Excel</div>
+    <div class="ticker-item"><span class="dot"></span>SQL · BigQuery</div>
+    <div class="ticker-item"><span class="dot"></span>Python</div>
+    <div class="ticker-item"><span class="dot"></span>Power BI</div>
+    <div class="ticker-item"><span class="dot"></span>Predictive Modeling</div>
+    <div class="ticker-item"><span class="dot"></span>Business Intelligence</div>
+    <div class="ticker-item"><span class="dot"></span>Data Visualization</div>
+    <div class="ticker-item"><span class="dot"></span>Statistical Analysis</div>
+    <div class="ticker-item"><span class="dot"></span>Google Analytics</div>
+    <div class="ticker-item"><span class="dot"></span>KPI Design</div>
+    <div class="ticker-item"><span class="dot"></span>SLA Monitoring</div>
+    <div class="ticker-item"><span class="dot"></span>Generative AI</div>
+    <div class="ticker-item"><span class="dot"></span>Enterprise Design Thinking</div>
+    <div class="ticker-item"><span class="dot"></span>Process Optimization</div>
+    <!-- duplicate for seamless loop -->
+    <div class="ticker-item"><span class="dot"></span>Microsoft Excel</div>
+    <div class="ticker-item"><span class="dot"></span>SQL · BigQuery</div>
+    <div class="ticker-item"><span class="dot"></span>Python</div>
+    <div class="ticker-item"><span class="dot"></span>Power BI</div>
+    <div class="ticker-item"><span class="dot"></span>Predictive Modeling</div>
+    <div class="ticker-item"><span class="dot"></span>Business Intelligence</div>
+    <div class="ticker-item"><span class="dot"></span>Data Visualization</div>
+    <div class="ticker-item"><span class="dot"></span>Statistical Analysis</div>
+    <div class="ticker-item"><span class="dot"></span>Google Analytics</div>
+    <div class="ticker-item"><span class="dot"></span>KPI Design</div>
+    <div class="ticker-item"><span class="dot"></span>SLA Monitoring</div>
+    <div class="ticker-item"><span class="dot"></span>Generative AI</div>
+    <div class="ticker-item"><span class="dot"></span>Enterprise Design Thinking</div>
+    <div class="ticker-item"><span class="dot"></span>Process Optimization</div>
+  </div>
+</div>
+
+<!-- ══ ABOUT ══ -->
+<section id="about">
+  <div class="about-left fade-up">
+    <span class="section-index" data-en="01 / About" data-ar="01 / من أنا">01 / About</span>
+    <h2 class="section-h" data-en="Data-driven<br><em>by nature</em>" data-ar="مدفوع بالبيانات<br><em>بطبيعتي</em>">Data-driven<br><em>by nature</em></h2>
+    <div class="info-list" style="margin-top:2.5rem">
+      <div class="info-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg><span class="info-row-label" data-en="Role" data-ar="المسمى">Role</span><span class="info-row-val" data-en="Senior Customer Operations Analyst" data-ar="محلل خدمات العمليات الأول">Senior Customer Operations Analyst</span></div>
+      <div class="info-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg><span class="info-row-label" data-en="Company" data-ar="الشركة">Company</span><span class="info-row-val" data-en="STC Solutions — Riyadh" data-ar="STC Solutions — الرياض">STC Solutions — Riyadh</span></div>
+      <div class="info-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span class="info-row-label" data-en="Location" data-ar="الموقع">Location</span><span class="info-row-val" data-en="Riyadh, Saudi Arabia" data-ar="الرياض، المملكة العربية السعودية">Riyadh, Saudi Arabia</span></div>
+      <div class="info-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg><span class="info-row-label" data-en="Languages" data-ar="اللغات">Languages</span><span class="info-row-val" data-en="Arabic (Native) · English" data-ar="العربية (الأم) · الإنجليزية">Arabic (Native) · English</span></div>
+      <div class="info-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg><span class="info-row-label" data-en="Education" data-ar="التعليم">Education</span><span class="info-row-val" data-en="Adv. Diploma IT — TVTC Riyadh" data-ar="دبلوم متقدم تقنية معلومات — TVTC الرياض">Adv. Diploma IT — TVTC Riyadh</span></div>
+    </div>
+  </div>
+  <div class="about-right fade-up">
+    <p data-en="Results-driven Senior Data &amp; Operations Analyst with over <strong>9 years of focused experience</strong> in business intelligence, predictive modeling, and operational excellence within the telecommunications sector at STC Solutions — one of Saudi Arabia's leading technology companies." data-ar="محلل بيانات وعمليات أول متخصص بخبرة تزيد على <strong>9 سنوات</strong> في ذكاء الأعمال والنمذجة التنبؤية والتميز التشغيلي في قطاع الاتصالات لدى STC Solutions.">
+      Results-driven Senior Data &amp; Operations Analyst with over <strong>9 years of focused experience</strong> in business intelligence, predictive modeling, and operational excellence within the telecommunications sector at STC Solutions — one of Saudi Arabia's leading technology companies.
+    </p>
+    <p data-en="I specialize in developing predictive models, streamlining workflows, and translating complex datasets into strategic insights that empower executive decision-making. Backed by <strong>17+ years of progressive experience</strong> across banking, government, and operations." data-ar="أتخصص في بناء النماذج التنبؤية وتحسين سير العمل وترجمة مجموعات البيانات المعقدة إلى رؤى استراتيجية، مدعوماً بـ <strong>17+ سنة</strong> من الخبرة التراكمية.">
+      I specialize in developing predictive models, streamlining workflows, and translating complex datasets into strategic insights that empower executive decision-making. Backed by <strong>17+ years of progressive experience</strong> across banking, government, and operations.
+    </p>
+    <p data-en="Bilingual in Arabic and English — I bring both technical depth and cross-cultural communication skills to every engagement." data-ar="ثنائي اللغة عربي وإنجليزي — أجمع بين العمق التقني ومهارات التواصل عبر الثقافات في كل مشروع.">
+      Bilingual in Arabic and English — I bring both technical depth and cross-cultural communication skills to every engagement.
+    </p>
+    <div class="about-chips">
+      <div class="about-chip">Advanced Excel</div>
+      <div class="about-chip">SQL</div>
+      <div class="about-chip">Python</div>
+      <div class="about-chip">Predictive Modeling</div>
+      <div class="about-chip">Power BI</div>
+      <div class="about-chip">SLA Monitoring</div>
+      <div class="about-chip">GenAI / AIBIZ</div>
+      <div class="about-chip">KPI Design</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ACCOMPLISHMENTS ══ -->
+<section id="accomplishments">
+  <span class="section-index fade-up" data-en="02 / Impact" data-ar="02 / الإنجازات">02 / Impact</span>
+  <h2 class="section-h fade-up" data-en="Key<br><em>Accomplishments</em>" data-ar="إنجازات<br><em>رئيسية</em>">Key<br><em>Accomplishments</em></h2>
+  <div class="acc-grid">
+    <div class="acc-card fade-up">
+      <div class="acc-icon">📊</div>
+      <div class="acc-num">25%</div>
+      <div class="acc-label" data-en="Forecasting Accuracy ↑" data-ar="دقة التنبؤ ↑">Forecasting Accuracy ↑</div>
+      <div class="acc-desc" data-en="Predictive models improving business forecast accuracy across multiple STC departments." data-ar="نماذج تنبؤية تُحسّن دقة التوقعات عبر أقسام متعددة في STC.">Predictive models improving business forecast accuracy across multiple STC departments.</div>
+    </div>
+    <div class="acc-card fade-up">
+      <div class="acc-icon">⚙️</div>
+      <div class="acc-num">30%</div>
+      <div class="acc-label" data-en="Operational Workload ↓" data-ar="العبء التشغيلي ↓">Operational Workload ↓</div>
+      <div class="acc-desc" data-en="Automated manual reporting via SQL & Power BI, freeing capacity for strategic analysis." data-ar="أتمتة التقارير اليدوية عبر SQL وPower BI، مما أتاح وقتاً للتحليل الاستراتيجي.">Automated manual reporting via SQL & Power BI, freeing capacity for strategic analysis.</div>
+    </div>
+    <div class="acc-card fade-up">
+      <div class="acc-icon">🎓</div>
+      <div class="acc-num">30+</div>
+      <div class="acc-label" data-en="Agents Trained" data-ar="موظف مُدرَّب">Agents Trained</div>
+      <div class="acc-desc" data-en="Q1 2019 STC Call Centre training on Tawasol Aamal, Oneview & Alepo — FCR improved ~20%." data-ar="تدريب مركز الاتصال STC Q1 2019 على توصل أعمال وOneview وAlepo — تحسّن FCR بنسبة 20%.">Q1 2019 STC Call Centre training on Tawasol Aamal, Oneview & Alepo — FCR improved ~20%.</div>
+    </div>
+    <div class="acc-card fade-up">
+      <div class="acc-icon">📺</div>
+      <div class="acc-num">TV KSA</div>
+      <div class="acc-label" data-en="National TV Contributor" data-ar="مساهم في التلفزيون الوطني">National TV Contributor</div>
+      <div class="acc-desc" data-en="Restructured staffing model for correspondents; on-air contributor to scientific & cultural programming." data-ar="أعاد هيكلة نموذج التوظيف للمراسلين؛ مساهم على الهواء في البرامج العلمية والثقافية.">Restructured staffing model for correspondents; on-air contributor to scientific & cultural programming.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ EXPERIENCE ══ -->
+<section id="experience">
+  <h2 class="section-h fade-up" style="margin-bottom:4rem" data-en="Experience<br><em>Timeline</em>" data-ar="مسيرة<br><em>مهنية</em>">Experience<br><em>Timeline</em></h2>
+
+  <div class="exp-row fade-up">
+    <div class="exp-period" data-en="Jan 2017<br>— Present" data-ar="يناير 2017<br>— حتى الآن">Jan 2017<br>— Present</div>
+    <div class="exp-content">
+      <div class="exp-title" data-en="Senior Customer Operations Services Analyst" data-ar="محلل خدمات العمليات الأول">Senior Customer Operations Services Analyst <span class="exp-badge" data-en="Current" data-ar="حالي">Current</span></div>
+      <div class="exp-company" data-en="STC Solutions — Riyadh, KSA" data-ar="STC Solutions — الرياض، المملكة العربية السعودية">STC Solutions — Riyadh, KSA</div>
+      <ul class="exp-bullets">
+        <li data-en="Developed predictive models improving forecasting accuracy by <strong>up to 25%</strong> across departments." data-ar="طوّر نماذج تنبؤية رفعت دقة التوقعات بنسبة <strong>تصل إلى 25%</strong> عبر الأقسام.">Developed predictive models improving forecasting accuracy by <strong>up to 25%</strong> across departments.</li>
+        <li data-en="Automated monthly reporting, reducing operational workload by <strong>~30%</strong> using SQL, Excel, and Power BI." data-ar="أتمت التقارير الشهرية وخفّض العبء التشغيلي بنسبة <strong>~30%</strong> باستخدام SQL وExcel وPower BI.">Automated monthly reporting, reducing operational workload by <strong>~30%</strong> using SQL, Excel, and Power BI.</li>
+        <li data-en="Produced KPI dashboards for senior stakeholders, surfacing underperforming areas for strategic action." data-ar="أنتج لوحات KPI للقيادة العليا لتحديد مجالات الأداء المنخفض للتدخل الاستراتيجي.">Produced KPI dashboards for senior stakeholders, surfacing underperforming areas for strategic action.</li>
+        <li data-en="Led cross-departmental collaboration and staff training, improving FCR by <strong>~20%</strong>." data-ar="قاد التعاون بين الأقسام وتدريب الموظفين، محسّناً FCR بنسبة <strong>~20%</strong>.">Led cross-departmental collaboration and staff training, improving FCR by <strong>~20%</strong>.</li>
+        <li data-en="Enhanced data integrity by reviewing financial statements and implementing internal controls." data-ar="عزّز سلامة البيانات بمراجعة البيانات المالية وتطبيق ضوابط داخلية.">Enhanced data integrity by reviewing financial statements and implementing internal controls.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="exp-row fade-up">
+    <div class="exp-period" data-en="May 2013<br>— Dec 2016" data-ar="مايو 2013<br>— ديسمبر 2016">May 2013<br>— Dec 2016</div>
+    <div class="exp-content">
+      <div class="exp-title" data-en="Call Centre Agent" data-ar="موظف مركز الاتصال">Call Centre Agent</div>
+      <div class="exp-company" data-en="STC — Riyadh, KSA" data-ar="STC — الرياض، المملكة العربية السعودية">STC — Riyadh, KSA</div>
+      <div class="exp-desc" data-en="Managed high call volumes, mentored new staff, and maintained accurate records across OneView, ICMS, and Tawasul systems ensuring regulatory compliance." data-ar="أدار أحجام مكالمات عالية وأرشد الموظفين الجدد وحافظ على سجلات دقيقة عبر أنظمة OneView وICMS وتواصل مع ضمان الامتثال التنظيمي.">Managed high call volumes, mentored new staff, and maintained accurate records across OneView, ICMS, and Tawasul systems ensuring regulatory compliance.</div>
+    </div>
+  </div>
+
+  <div class="exp-row fade-up">
+    <div class="exp-period" data-en="Jun 2011<br>— Jan 2013" data-ar="يونيو 2011<br>— يناير 2013">Jun 2011<br>— Jan 2013</div>
+    <div class="exp-content">
+      <div class="exp-title" data-en="Secretary" data-ar="سكرتير">Secretary</div>
+      <div class="exp-company" data-en="Ministry of Culture and Media — Riyadh, KSA" data-ar="وزارة الثقافة والإعلام — الرياض، المملكة العربية السعودية">Ministry of Culture and Media — Riyadh, KSA</div>
+      <div class="exp-desc" data-en="Administrative operations including scheduling, travel coordination, financial reporting, and stakeholder communication." data-ar="العمليات الإدارية شاملةً الجدولة وتنسيق السفر والتقارير المالية والتواصل مع أصحاب المصلحة.">Administrative operations including scheduling, travel coordination, financial reporting, and stakeholder communication.</div>
+    </div>
+  </div>
+
+  <div class="exp-row fade-up">
+    <div class="exp-period" data-en="Aug 2008<br>— May 2011" data-ar="أغسطس 2008<br>— مايو 2011">Aug 2008<br>— May 2011</div>
+    <div class="exp-content">
+      <div class="exp-title" data-en="Junior Data Analyst" data-ar="محلل بيانات مبتدئ">Junior Data Analyst</div>
+      <div class="exp-company" data-en="AlRajhi Bank — Riyadh, KSA" data-ar="مصرف الراجحي — الرياض، المملكة العربية السعودية">AlRajhi Bank — Riyadh, KSA</div>
+      <div class="exp-desc" data-en="Data analysis, dataset validation with Excel and database tools, and collaboration with developers on analytics software implementation in line with bank data governance policies." data-ar="تحليل البيانات والتحقق من صحة مجموعات البيانات بأدوات Excel وقواعد البيانات، والتعاون مع المطورين لتطبيق برامج التحليل وفق سياسات حوكمة البيانات في البنك.">Data analysis, dataset validation with Excel and database tools, and collaboration with developers on analytics software implementation in line with bank data governance policies.</div>
+    </div>
+  </div>
+
+  <div class="exp-row fade-up">
+    <div class="exp-period" data-en="Jul 2007<br>— Dec 2008" data-ar="يوليو 2007<br>— ديسمبر 2008">Jul 2007<br>— Dec 2008</div>
+    <div class="exp-content">
+      <div class="exp-title" data-en="Computerized Data Entry Specialist" data-ar="أخصائي إدخال بيانات">Computerized Data Entry Specialist</div>
+      <div class="exp-company" data-en="Service Arts Organization — Riyadh, KSA" data-ar="منظمة فنون الخدمة — الرياض، المملكة العربية السعودية">Service Arts Organization — Riyadh, KSA</div>
+      <div class="exp-desc" data-en="High-volume data entry tasks with accuracy, meeting tight deadlines while maintaining quality standards." data-ar="مهام إدخال بيانات بحجم كبير بدقة عالية، مع الوفاء بالمواعيد المحددة والحفاظ على معايير الجودة.">High-volume data entry tasks with accuracy, meeting tight deadlines while maintaining quality standards.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CERTIFICATIONS ══ -->
+<section id="certifications">
+  <span class="section-index fade-up" data-en="04 / Credentials" data-ar="04 / الشهادات">04 / Credentials</span>
+  <h2 class="section-h fade-up" style="margin-bottom:3rem" data-en="Professional<br><em>Certifications</em>" data-ar="شهادات<br><em>مهنية</em>">Professional<br><em>Certifications</em></h2>
+
+  <div class="badge-wall" role="list">
+    <div class="badge-item" role="listitem"><div class="badge-tooltip">IBM Enterprise Design Thinking: Practitioner</div><img src="assets/badges/ibm-design-thinking-practitioner.jpg" alt="IBM EDT Practitioner" class="badge-img" loading="lazy"></div>
+    <div class="badge-item" role="listitem"><div class="badge-tooltip">IBM Enterprise Design Thinking: Co-Creator</div><img src="assets/badges/ibm-co-creator.jpg" alt="IBM EDT Co-Creator" class="badge-img" loading="lazy"></div>
+    <div class="badge-item" role="listitem"><div class="badge-tooltip">IBM EDT: Team Essentials for AI</div><img src="assets/badges/ibm-team-essentials-ai.jpg" alt="IBM Team Essentials AI" class="badge-img" loading="lazy"></div>
+    <div class="badge-item" role="listitem"><div class="badge-tooltip">Data Visualization with Python — IBM</div><img src="assets/badges/ibm-data-viz-python.jpg" alt="IBM Data Viz Python" class="badge-img" loading="lazy"></div>
+    <div class="badge-item" role="listitem"><div class="badge-tooltip">Data Visualization & Dashboard Essentials — IBM</div><img src="assets/badges/ibm-data-viz-dashboard.jpg" alt="IBM Dashboard Essentials" class="badge-img" loading="lazy"></div>
+    <div class="badge-item" role="listitem"><div class="badge-tooltip">AIBIZ / GenAIBIZ — STC Academy × CertNexus</div><img src="assets/badges/aibiz-genaibiz.jpg" alt="AIBIZ GenAIBIZ" class="badge-img" loading="lazy"></div>
+  </div>
+
+  <div class="cert-grid">
+    <div class="cert-group fade-up">
+      <div class="cert-group-head" data-en="IBM — Data Science & Analytics" data-ar="IBM — علم البيانات والتحليلات">IBM — Data Science & Analytics</div>
+      <div class="cert-item-row"><div class="cert-dot"></div><div><div class="cert-name">Databases and SQL for Data Science with Python</div><div class="cert-issuer">IBM · with Honors</div></div></div>
+      <div class="cert-item-row"><div class="cert-dot"></div><div><div class="cert-name">Python for Data Science, AI & Development</div><div class="cert-issuer">IBM</div></div></div>
+      <div class="cert-item-row"><div class="cert-dot"></div><div><div class="cert-name">Data Visualization with Python</div><div class="cert-issuer">IBM / Coursera</div></div></div>
+      <div class="cert-item-row"><div class="cert-dot"></div><div><div class="cert-name">Data Visualization & Dashboard Essentials</div><div class="cert-issuer">IBM / Coursera</div></div></div>
+      <div class="cert-item-row"><div class="cert-dot"></div><div><div class="cert-name">Python Project for Data Science</div><div class="cert-issuer">IBM</div></div></div>
+      <div class="cert-item-row"><div class="cert-dot"></div><div><div class="cert-name">Introduction to Data Analytics</div><div class="cert-issuer">IBM</div></div></div>
+      <div class="cert-item-row"><div class="cert-dot"></div><div><div class="cert-name">Excel Basics for Data Analysis</div><div class="cert-issuer">IBM</div></div></div>
+      <div class="cert-item-row"><div class="cert-dot"></div><div><div class="cert-name">Data Visualization with Excel and Cognos</div><div class="cert-issuer">IBM</div></div></div>
+    </div>
+    <div class="cert-group fade-up">
+      <div class="cert-group-head" data-en="IBM — Enterprise Design Thinking" data-ar="IBM — التفكير التصميمي المؤسسي">IBM — Enterprise Design Thinking</div>
+      <div class="cert-item-row"><div class="cert-dot"></div><div><div class="cert-name">Enterprise Design Thinking: Practitioner</div><div class="cert-issuer">IBM</div></div></div>
+      <div class="cert-item-row"><div class="cert-dot"></div><div><div class="cert-name">Enterprise Design Thinking: Co-Creator</div><div class="cert-issuer">IBM</div></div></div>
+      <div class="cert-item-row"><div class="cert-dot"></div><div><div class="cert-name">Enterprise Design Thinking: Team Essentials for AI</div><div class="cert-issuer">IBM</div></div></div>
+      <div class="cert-group-head" style="margin-top:2rem" data-en="AI & Business Intelligence" data-ar="الذكاء الاصطناعي وذكاء الأعمال">AI & Business Intelligence</div>
+      <div class="cert-item-row"><div class="cert-dot" style="background:var(--gold)"></div><div><div class="cert-name">AIBIZ / GenAIBIZ — think AI</div><div class="cert-issuer">STC Academy | CertNexus</div></div></div>
+      <div class="cert-group-head" style="margin-top:2rem" data-en="Technical" data-ar="التقنية">Technical</div>
+      <div class="cert-item-row"><div class="cert-dot"></div><div><div class="cert-name">Computer Maintenance Training A+</div><div class="cert-issuer">CompTIA</div></div></div>
+      <div class="cert-item-row"><div class="cert-dot"></div><div><div class="cert-name">Preparing for CCNA Certification Exams</div><div class="cert-issuer">Cisco</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PORTFOLIO ══ -->
+<section id="portfolio">
+  <div class="portfolio-header">
+    <h2 class="section-h fade-up" data-en="Selected<br><em>Projects</em>" data-ar="مشاريع<br><em>مختارة</em>">Selected<br><em>Projects</em></h2>
+    <div class="portfolio-count" data-en="06 CASE STUDIES · Microsoft Excel" data-ar="06 دراسات حالة · Microsoft Excel">06 CASE STUDIES · Microsoft Excel</div>
+  </div>
+
+  <div class="projects-grid">
+    <!-- Featured -->
+    <a href="projects/azer-rtts-tts-status-in-systems.html" class="project-card featured fade-up">
+      <div>
+        <div class="featured-badge" data-en="⭐ Management Commended" data-ar="⭐ موصى به من الإدارة">⭐ Management Commended</div>
+        <div class="pc-year" data-en="2021 · Microsoft Excel" data-ar="2021 · Microsoft Excel">2021 · Microsoft Excel</div>
+        <div class="pc-title" data-en="Azer & RTTS — TT's Status in Systems" data-ar="Azer و RTTS — حالة التذاكر في الأنظمة">Azer & RTTS — TT's Status in Systems</div>
+        <div class="pc-desc" data-en="Cross-operator SLA monitoring dashboard integrating Azer Digital Care and RTTS data. Calculates actual operational duration vs. contractual time and surfaces Top-5 highest-duration tickets for immediate escalation." data-ar="لوحة مراقبة SLA متعددة المشغلين تدمج بيانات Azer Digital Care وRTTS. تحسب المدة التشغيلية الفعلية مقابل الوقت التعاقدي وتعرض أعلى 5 تذاكر مدةً للتصعيد الفوري.">Cross-operator SLA monitoring dashboard integrating Azer Digital Care and RTTS data. Calculates actual operational duration vs. contractual time and surfaces Top-5 highest-duration tickets for immediate escalation.</div>
+        <div class="pc-tag" data-en="SLA Monitoring" data-ar="مراقبة SLA">SLA Monitoring</div>
+        <div class="pc-arrow">→</div>
+      </div>
+      <div>
+        <div class="featured-stat">
+          <div class="fs-num">2</div>
+          <div class="fs-label">Systems<br>Integrated</div>
+        </div>
+      </div>
+    </a>
+
+    <a href="projects/employee-self-service-kpi-dashboard.html" class="project-card fade-up">
+      <div class="pc-year" data-en="2019 · Microsoft Excel" data-ar="2019 · Microsoft Excel">2019 · Microsoft Excel</div>
+      <div class="pc-title" data-en="Employee Self-Service KPI Dashboard" data-ar="لوحة KPI للخدمة الذاتية للموظفين">Employee Self-Service KPI Dashboard</div>
+      <div class="pc-desc" data-en="In active use since 2019. Lookup by STC ID for instant personal KPI breakdown — eliminated individual email reports entirely." data-ar="قيد الاستخدام منذ 2019. بحث برقم STC لاستعراض KPI الشخصي فورياً — ألغى التقارير الفردية بالبريد الإلكتروني كلياً.">In active use since 2019. Lookup by STC ID for instant personal KPI breakdown — eliminated individual email reports entirely.</div>
+      <div class="pc-tag" data-en="Self-Service · Still Active" data-ar="خدمة ذاتية · لا يزال نشطاً">Self-Service · Still Active</div>
+      <div class="pc-arrow">→</div>
+    </a>
+
+    <a href="projects/operations-center-dashboard.html" class="project-card fade-up">
+      <div class="pc-year" data-en="2023 · Microsoft Excel" data-ar="2023 · Microsoft Excel">2023 · Microsoft Excel</div>
+      <div class="pc-title" data-en="Operations Center Dashboard" data-ar="لوحة مركز العمليات">
