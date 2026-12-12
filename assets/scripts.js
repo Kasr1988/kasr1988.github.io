@@ -31,24 +31,20 @@ function closeModal(){
 function handleOverlayClick(e){if(e.target===document.getElementById('modal-overlay'))closeModal();}
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
 
-/* ── Side nav active section detection ── */
+/* ── Sidebar active section ── */
 (function(){
-  var ids=['hero','about','skills','accomplishments','experience','certifications','portfolio','education','contact'];
-  var items=document.querySelectorAll('.snav-item');
-  if(items.length === 0) return;
+  var links=[].slice.call(document.querySelectorAll('.sb-link'));
+  if(!links.length) return;
+  var secs=links.map(function(a){return document.getElementById(a.dataset.target);});
   function onScroll(){
-    var scrollY=window.scrollY+window.innerHeight/2;
-    var active=ids[0];
-    ids.forEach(function(id){
-      var el=document.getElementById(id);
-      if(el&&el.offsetTop<=scrollY)active=id;
-    });
-    items.forEach(function(item,i){
-      item.classList.toggle('active',ids[i]===active);
+    var y=window.scrollY+window.innerHeight*0.4, act=0;
+    secs.forEach(function(s,i){ if(s && s.offsetTop<=y) act=i; });
+    links.forEach(function(a,i){
+      var on=i===act; a.classList.toggle('active',on);
+      if(on) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');
     });
   }
-  window.addEventListener('scroll',onScroll,{passive:true});
-  onScroll();
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
 })();
 
 /* ── Top nav: solid background on scroll ── */
@@ -258,4 +254,101 @@ function toggleTheme(){
       });
     });
   });
+})();
+
+/* ═══════════════════════════════════════
+   MODERN MOTION — Progress, Counters, Reveals
+   ═══════════════════════════════════════ */
+
+/* ── Scroll progress bar ── */
+(function(){
+  var bar = document.getElementById('scroll-progress');
+  if(!bar) return;
+  function update(){
+    var h = document.documentElement;
+    var scrolled = h.scrollTop / (h.scrollHeight - h.clientHeight) * 100;
+    bar.style.width = scrolled + '%';
+  }
+  window.addEventListener('scroll', update, {passive:true});
+  update();
+})();
+
+/* ── Animated number counters in hero stats ── */
+(function(){
+  function animateCount(el, target, suffix, duration){
+    var start = 0;
+    var startTime = null;
+    function step(ts){
+      if(!startTime) startTime = ts;
+      var progress = Math.min((ts - startTime) / duration, 1);
+      /* easeOutExpo */
+      var eased = progress === 1 ? 1 : 1 - Math.pow(2, -10 * progress);
+      el.textContent = Math.round(eased * target) + suffix;
+      if(progress < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+
+  var observer = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(!entry.isIntersecting) return;
+      var el = entry.target;
+      observer.unobserve(el);
+      var text = el.textContent.trim();
+      var match = text.match(/^(\d+)(.*)$/);
+      if(!match) return;
+      var target = parseInt(match[1], 10);
+      var suffix = match[2] || '';
+      el.parentElement.classList.add('counted');
+      animateCount(el, target, suffix, 1400);
+    });
+  }, {threshold: 0.6});
+
+  document.addEventListener('DOMContentLoaded', function(){
+    document.querySelectorAll('.stat-num, .acc-num').forEach(function(el){
+      observer.observe(el);
+    });
+  });
+})();
+
+/* ── Badge wall + section title observers ── */
+(function(){
+  var obs = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        e.target.classList.add('visible');
+        obs.unobserve(e.target);
+      }
+    });
+  }, {threshold: 0.2});
+
+  document.addEventListener('DOMContentLoaded', function(){
+    document.querySelectorAll('.badge-wall, .section-title').forEach(function(el){
+      obs.observe(el);
+    });
+  });
+})();
+
+/* ── Parallax on hero shapes (mouse move) ── */
+(function(){
+  var hero = document.getElementById('hero');
+  if(!hero) return;
+  var shapes = null;
+  hero.addEventListener('mousemove', function(e){
+    if(window.innerWidth < 900) return;
+    if(!shapes) shapes = hero.querySelectorAll('.geo-shape');
+    var cx = (e.clientX / window.innerWidth - 0.5);
+    var cy = (e.clientY / window.innerHeight - 0.5);
+    shapes.forEach(function(s, i){
+      var depth = (i % 3 + 1) * 8;
+      s.style.marginLeft = (cx * depth) + 'px';
+      s.style.marginTop = (cy * depth) + 'px';
+    });
+  }, {passive:true});
+})();
+
+/* Hero name: stagger the blur-in letter by letter */
+(function(){
+  var letters = document.querySelectorAll('.hero-name .bl');
+  letters.forEach(function(el, i){ el.style.animationDelay = (120 + i * 55) + 'ms'; });
 })();
